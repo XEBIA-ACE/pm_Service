@@ -1,0 +1,14 @@
+spring:
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          # Test-only secret — 32 chars = 256 bits, satisfies HmacSHA256 minimum
+          secret: test-secret-key-for-unit-tests-only
+
+  # Disable Flyway and JPA auto-configuration in slice tests
+  flyway:
+    enabled: false
+  jpa:
+    hibernate:
+      ddl-auto: none

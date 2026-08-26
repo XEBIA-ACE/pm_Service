@@ -1,0 +1,30 @@
+# Build artifacts
+target/
+
+# Version control
+.git/
+.gitignore
+
+# Documentation
+*.md
+
+# Environment files (never bake secrets into the image)
+.env
+.env.*
+!.env.example
+
+# IDE / editor files
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# OS artefacts
+.DS_Store
+Thumbs.db
+
+# Maven wrapper (not needed inside the container)
+.mvn/
+mvnw
+mvnw.cmd
